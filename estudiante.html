@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Panel del Estudiante - Gestión de Tutorías</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <a href="estudiante.html" class="logo">Tutorías Académicas</a>
+        <div id="header-welcome-message" class="welcome-message-header"></div>
+    </header>
+
+    <main>
+        <div class="container">
+            <h2>Panel del Estudiante</h2>
+            
+            <div class="tab-navigation">
+                <button class="tab-button active" data-tab-target="solicitar-tab">Solicitar Tutoría</button>
+                <button class="tab-button" data-tab-target="disponibles-tab">Tutorías Disponibles</button>
+                <button class="tab-button" data-tab-target="mis-solicitudes-tab">Mis Solicitudes</button>
+                <button class="tab-button" data-tab-target="notificaciones-tab">Notificaciones <span id="unread-notifications-count" class="notification-badge">0</span></button> </div>
+
+            <div id="solicitar-tab" class="tab-content active">
+                <h3>Solicitar Nueva Tutoría</h3>
+                <form id="solicitud-form">
+                    <label for="tema">Tema</label>
+                    <input type="text" id="tema" placeholder="ej: python" required />
+                    
+                    <label for="fecha">Fecha</label>
+                    <input type="date" id="fecha" placeholder="dd/mm/aaaa" required />
+                    
+                    <label for="hora">Hora</label>
+                    <input type="time" id="hora" required />
+                    
+                    <label for="descripcion">Detalles de la sesión, objetivos, etc.</label>
+                    <textarea id="descripcion" placeholder="Describe lo que necesitas ayuda..." required></textarea>
+                    <button type="submit">Enviar Solicitud</button>
+                </form>
+            </div>
+
+            <div id="disponibles-tab" class="tab-content">
+                <h3>Tutorías Disponibles (Generadas por Profesores)</h3>
+                <ul id="tutorias-disponibles">
+                    </ul>
+            </div>
+
+            <div id="mis-solicitudes-tab" class="tab-content">
+                <h3>Mis Solicitudes de Tutoría</h3>
+                <ul id="lista-solicitudes">
+                    </ul>
+            </div>
+
+            <div id="notificaciones-tab" class="tab-content">
+                <h3>Mis Notificaciones</h3>
+                <ul id="notifications-list">
+                    </ul>
+                <button id="mark-all-read-btn" class="secondary-button">Marcar todas como leídas</button>
+            </div>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Gestión de Tutorías Académicas. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/estudiante.js"></script>
+</body>
+</html>

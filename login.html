@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Iniciar Sesión - Gestión de Tutorías</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <header>
+        <a href="index.html" class="logo">Tutorías Académicas</a>
+    </header>
+
+    <main>
+        <div class="container">
+            <h2>Iniciar Sesión</h2>
+            <form id="login-form">
+                <input type="text" id="username" placeholder="Usuario" required />
+                <input type="password" id="password" placeholder="Contraseña" required />
+                <button type="submit">Iniciar Sesión</button>
+            </form>
+            <p id="error-message" class="error-message"></p>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2023 Gestión de Tutorías Académicas. Todos los derechos reservados.</p>
+    </footer>
+
+    <script src="js/data.js"></script>
+    <script src="js/login.js"></script>
+</body>
+</html>

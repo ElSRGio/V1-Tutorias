@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Panel del Administrador</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <div class="container">
+    <h2>Panel del Administrador</h2>
+
+    <!-- Gestión de Usuarios -->
+    <h3>Gestión de Usuarios</h3>
+    <div id="user-management">
+      <form id="user-form">
+        <input type="hidden" id="user-id">
+        <label>Usuario: <input type="text" id="username" required></label>
+        <label>Contraseña: <input type="password" id="password" required></label>
+        <label>Rol: 
+          <select id="role" required>
+            <option value="estudiante">Estudiante</option>
+            <option value="tutor">Tutor</option>
+            <option value="admin">Administrador</option>
+          </select>
+        </label>
+        <button type="submit">Guardar</button>
+      </form>
+
+      <h4>Lista de Usuarios</h4>
+      <table border="1" cellpadding="5">
+        <thead>
+          <tr>
+            <th>ID</th>
+            <th>Usuario</th>
+            <th>Rol</th>
+            <th>Acciones</th>
+          </tr>
+        </thead>
+        <tbody id="user-table-body"></tbody>
+      </table>
+    </div>
+    <!-- Tutorías Completadas -->
+<h3>Tutorías Completadas</h3>
+<table border="1" cellpadding="5">
+  <thead>
+    <tr>
+      <th>Tema</th>
+      <th>Tutor</th>
+      <th>Estudiantes</th>
+      <th>Fecha y Hora</th>
+    </tr>
+  </thead>
+  <tbody id="completed-tutorias-body"></tbody>
+</table>
+
+
+    <!-- Gestión de Tutorías -->
+    <h3>Todas las Solicitudes de Tutoría</h3>
+    <ul id="all-solicitudes"></ul>
+  </div>
+
+  <script src="js/data.js"></script>
+  <script src="js/admin.js"></script>
+</body>
+</html>
